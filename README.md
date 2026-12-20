@@ -7,4 +7,4 @@
 The current version of this component is 0.25.17.
 
 ---  
-Last updated: 2026-12-20T14:43:10.977720572+01:00[Europe/Berlin]
+Last updated: 2026-12-20T14:57:57.207840841+01:00[Europe/Berlin]
